@@ -6,7 +6,6 @@ Horizontal bar that holds actions.
 
 - Category：Layout
 - Since：0.1.0
-- Docs：[toolbar](../../../docs/en/components/toolbar.md)
 
 ## Install
 
@@ -39,18 +38,18 @@ import { UToolbar } from '@uilo/kit-toolbar';
 
 ### Props
 
-| Prop      | Type      | Default | Description      |
-| --------- | --------- | ------- | ---------------- |
-| `label?`  | `string`  | `—`     | Accessible name. |
-| `sticky?` | `boolean` | `false` | Whether sticky.  |
+| Prop | Type | Default | Description |
+| --- | --- | --- | --- |
+| `label?` | `string` | `—` | Accessible name. |
+| `sticky?` | `boolean` | `false` | Whether sticky. |
 
 ### Slots
 
-| Slot      | Description       |
-| --------- | ----------------- |
-| `start`   | Leading content.  |
-| `default` | Main content.     |
-| `end`     | Trailing content. |
+| Slot | Description |
+| --- | --- |
+| `start` | Leading content. |
+| `default` | Main content. |
+| `end` | Trailing content. |
 
 ## Examples
 
