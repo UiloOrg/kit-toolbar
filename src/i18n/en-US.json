@@ -1,0 +1,10 @@
+{
+  "meta.title": "Toolbar",
+  "meta.description": "Horizontal bar that holds actions.",
+  "props.label": "Accessible name.",
+  "props.sticky": "Whether sticky.",
+  "slots.start": "Leading content.",
+  "slots.default": "Main content.",
+  "slots.end": "Trailing content.",
+  "examples.BasicDemo": "Basic usage"
+}
