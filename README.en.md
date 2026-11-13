@@ -38,18 +38,18 @@ import { UToolbar } from '@uilo/kit-toolbar';
 
 ### Props
 
-| Prop | Type | Default | Description |
-| --- | --- | --- | --- |
-| `label?` | `string` | `—` | Accessible name. |
-| `sticky?` | `boolean` | `false` | Whether sticky. |
+| Prop      | Type      | Default | Description      |
+| --------- | --------- | ------- | ---------------- |
+| `label?`  | `string`  | `—`     | Accessible name. |
+| `sticky?` | `boolean` | `false` | Whether sticky.  |
 
 ### Slots
 
-| Slot | Description |
-| --- | --- |
-| `start` | Leading content. |
-| `default` | Main content. |
-| `end` | Trailing content. |
+| Slot      | Description       |
+| --------- | ----------------- |
+| `start`   | Leading content.  |
+| `default` | Main content.     |
+| `end`     | Trailing content. |
 
 ## Examples
 
