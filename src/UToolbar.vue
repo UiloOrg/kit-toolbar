@@ -13,7 +13,7 @@ defineSlots<Slots>();
     class="u-toolbar"
     :class="{ 'is-sticky': sticky }"
     role="toolbar"
-    :aria-label="label || undefined"
+    v-bind="label ? { 'aria-label': label } : {}"
   >
     <div v-if="$slots.start" class="u-toolbar__start"><slot name="start" /></div>
     <div class="u-toolbar__content"><slot /></div>
