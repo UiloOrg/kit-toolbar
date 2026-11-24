@@ -1,11 +1,14 @@
 # UToolbar Toolbar
 
-> Auto-generated. Edit TSDoc in `src/*.types.ts` or `src/meta.ts`, then run `pnpm docs:gen`.
+[简体中文](https://github.com/UiloOrg/kit-toolbar/blob/main/README.md) | English
+
+> Auto-generated. Edit TSDoc in `src/*.types.ts` (or the component `<script>` block) or `src/meta.ts`, then run `pnpm docs:gen`.
 
 Horizontal bar that holds actions.
 
 - Category：Layout
 - Since：0.1.0
+- Repository：[UiloOrg/kit-toolbar](https://github.com/UiloOrg/kit-toolbar)
 
 ## Install
 
@@ -13,26 +16,26 @@ Horizontal bar that holds actions.
 pnpm add @uilo/kit-toolbar
 ```
 
-Import styles：
-
-```ts
-import '@uilo/kit-toolbar/style.css';
-```
-
 ## Usage
 
 ```vue
 <script setup lang="ts">
+import { UButton } from '@uilo/kit-button';
+
 import { UToolbar } from '@uilo/kit-toolbar';
 </script>
 
 <template>
   <UToolbar label="Actions">
     <span>Title</span>
-    <template #end><button type="button">Action</button></template>
+    <template #end><UButton size="sm">Action</UButton></template>
   </UToolbar>
 </template>
 ```
+
+## Examples
+
+- `BasicDemo.en-US.vue`: Basic usage
 
 ## API
 
@@ -45,12 +48,8 @@ import { UToolbar } from '@uilo/kit-toolbar';
 
 ### Slots
 
-| Slot      | Description       |
-| --------- | ----------------- |
-| `start`   | Leading content.  |
-| `default` | Main content.     |
-| `end`     | Trailing content. |
-
-## Examples
-
-- `BasicDemo.en-US.vue`: Basic usage
+| Slot      | Payload | Description       |
+| --------- | ------- | ----------------- |
+| `start`   | —       | Leading content.  |
+| `default` | —       | Main content.     |
+| `end`     | —       | Trailing content. |
