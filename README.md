@@ -1,22 +1,22 @@
-# UToolbar 工具栏
+# UToolbar Toolbar
 
-简体中文 | [English](https://github.com/UiloOrg/kit-toolbar/blob/main/README.en.md)
+English | [简体中文](https://github.com/UiloOrg/kit-toolbar/blob/main/README.zh-CN.md)
 
-> 自动生成，请修改 `src/*.types.ts`（或组件 `<script>` 块）的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
+> Auto-generated. Edit TSDoc in `src/*.types.ts` (or the component `<script>` block) or `src/meta.ts`, then run `pnpm docs:gen`.
 
-承载操作按钮的横向工具条。
+Horizontal bar that holds actions.
 
-- 分类：布局
-- 起始版本：0.1.0
-- 仓库：[UiloOrg/kit-toolbar](https://github.com/UiloOrg/kit-toolbar)
+- Category：Layout
+- Since：0.1.0
+- Repository：[UiloOrg/kit-toolbar](https://github.com/UiloOrg/kit-toolbar)
 
-## 安装
+## Install
 
 ```bash
 pnpm add @uilo/kit-toolbar
 ```
 
-## 使用
+## Usage
 
 ```vue
 <script setup lang="ts">
@@ -26,30 +26,30 @@ import { UToolbar } from '@uilo/kit-toolbar';
 </script>
 
 <template>
-  <UToolbar label="操作栏">
-    <span>标题</span>
-    <template #end><UButton size="sm">操作</UButton></template>
+  <UToolbar label="Actions">
+    <span>Title</span>
+    <template #end><UButton size="sm">Action</UButton></template>
   </UToolbar>
 </template>
 ```
 
-## 示例
+## Examples
 
-- `BasicDemo.vue`：基础用法
+- `BasicDemo.en-US.vue`: Basic usage
 
 ## API
 
-### 属性
+### Props
 
-| 属性      | 类型      | 默认值  | 说明         |
-| --------- | --------- | ------- | ------------ |
-| `label?`  | `string`  | `—`     | 可访问名称。 |
-| `sticky?` | `boolean` | `false` | 是否吸顶。   |
+| Prop      | Type      | Default | Description      |
+| --------- | --------- | ------- | ---------------- |
+| `label?`  | `string`  | `—`     | Accessible name. |
+| `sticky?` | `boolean` | `false` | Whether sticky.  |
 
-### 插槽
+### Slots
 
-| 插槽      | 参数 | 说明       |
-| --------- | ---- | ---------- |
-| `start`   | —    | 左侧内容。 |
-| `default` | —    | 主内容。   |
-| `end`     | —    | 右侧内容。 |
+| Slot      | Payload | Description       |
+| --------- | ------- | ----------------- |
+| `start`   | —       | Leading content.  |
+| `default` | —       | Main content.     |
+| `end`     | —       | Trailing content. |
