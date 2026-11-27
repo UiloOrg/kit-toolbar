@@ -9,6 +9,7 @@
 - 分类：布局
 - 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-toolbar](https://github.com/UiloOrg/kit-toolbar)
+- 文档：[uilo.dev/zh-CN/components/toolbar](https://uilo.dev/zh-CN/components/toolbar)
 
 ## 安装
 
@@ -17,6 +18,12 @@ pnpm add @uilo/kit-toolbar
 ```
 
 ## 使用
+
+```ts
+import { UToolbar } from '@uilo/kit-toolbar';
+```
+
+## 示例
 
 ```vue
 <script setup lang="ts">
@@ -32,10 +39,6 @@ import { UToolbar } from '@uilo/kit-toolbar';
   </UToolbar>
 </template>
 ```
-
-## 示例
-
-- `BasicDemo.vue`：基础用法
 
 ## API
 

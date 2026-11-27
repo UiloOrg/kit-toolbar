@@ -9,6 +9,7 @@ Horizontal bar that holds actions.
 - Category：Layout
 - Since：0.1.0
 - Repository：[UiloOrg/kit-toolbar](https://github.com/UiloOrg/kit-toolbar)
+- Documentation：[uilo.dev/components/toolbar](https://uilo.dev/components/toolbar)
 
 ## Install
 
@@ -17,6 +18,12 @@ pnpm add @uilo/kit-toolbar
 ```
 
 ## Usage
+
+```ts
+import { UToolbar } from '@uilo/kit-toolbar';
+```
+
+## Examples
 
 ```vue
 <script setup lang="ts">
@@ -32,10 +39,6 @@ import { UToolbar } from '@uilo/kit-toolbar';
   </UToolbar>
 </template>
 ```
-
-## Examples
-
-- `BasicDemo.en-US.vue`: Basic usage
 
 ## API
 
