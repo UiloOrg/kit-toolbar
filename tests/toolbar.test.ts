@@ -18,4 +18,13 @@ describe('UToolbar', () => {
     expect(wrapper.text()).toContain('中');
     expect(wrapper.text()).toContain('右');
   });
+
+  it('支持纵向与吸顶偏移', () => {
+    const wrapper = mount(UToolbar, {
+      props: { orientation: 'vertical', sticky: true, stickyOffset: 42 },
+    });
+    expect(wrapper.classes()).toContain('u-toolbar--vertical');
+    expect(wrapper.attributes('aria-orientation')).toBe('vertical');
+    expect(wrapper.attributes('style')).toContain('top: 42px');
+  });
 });

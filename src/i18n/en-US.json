@@ -1,8 +1,10 @@
 {
   "meta.title": "Toolbar",
-  "meta.description": "Horizontal bar that holds actions.",
+  "meta.description": "Horizontal or vertical bar that holds actions.",
   "props.label": "Accessible name.",
   "props.sticky": "Whether sticky.",
+  "props.stickyOffset": "Offset from the top when sticky (numbers are px).",
+  "props.orientation": "Toolbar orientation.",
   "slots.start": "Leading content.",
   "slots.default": "Main content.",
   "slots.end": "Trailing content.",

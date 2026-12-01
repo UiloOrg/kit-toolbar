@@ -1,4 +1,12 @@
 {
   "meta.title": "工具栏",
-  "meta.description": "承载操作按钮的横向工具条。"
+  "meta.description": "承载操作按钮的横向或纵向工具条。",
+  "props.label": "可访问名称。",
+  "props.sticky": "是否吸顶。",
+  "props.stickyOffset": "吸顶时距顶部的距离（数字按 px 处理）。",
+  "props.orientation": "排列方向。",
+  "slots.start": "起始内容。",
+  "slots.default": "主内容。",
+  "slots.end": "末尾内容。",
+  "examples.BasicDemo": "基础用法"
 }

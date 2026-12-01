@@ -8,6 +8,18 @@ export interface Props {
    * @default false
    */
   sticky?: boolean;
+  /**
+   * 吸顶时距顶部的距离（数字按 px 处理）。
+   * @default 0
+   * @en Offset from the top when sticky (numbers are px).
+   */
+  stickyOffset?: number | string;
+  /**
+   * 排列方向。
+   * @default 'horizontal'
+   * @en Toolbar orientation.
+   */
+  orientation?: 'horizontal' | 'vertical';
 }
 
 /** 工具栏插槽。 */
@@ -25,6 +37,8 @@ export interface Slots {
 withDefaults(defineProps<Props>(), {
   label: '',
   sticky: false,
+  stickyOffset: 0,
+  orientation: 'horizontal',
 });
 defineSlots<Slots>();
 </script>
@@ -32,8 +46,19 @@ defineSlots<Slots>();
 <template>
   <div
     class="u-toolbar"
-    :class="{ 'is-sticky': sticky }"
+    :class="{
+      'is-sticky': sticky,
+      'u-toolbar--vertical': orientation === 'vertical',
+    }"
     role="toolbar"
+    :aria-orientation="orientation"
+    :style="
+      sticky
+        ? {
+            top: typeof stickyOffset === 'number' ? `${stickyOffset}px` : stickyOffset,
+          }
+        : undefined
+    "
     v-bind="label ? { 'aria-label': label } : {}"
   >
     <div v-if="$slots.start" class="u-toolbar__start"><slot name="start" /></div>
@@ -56,6 +81,21 @@ defineSlots<Slots>();
   position: sticky;
   top: 0;
   z-index: 10;
+}
+
+.u-toolbar--vertical {
+  flex-direction: column;
+  align-items: stretch;
+  width: fit-content;
+  border-right: 1px solid var(--uilo-color-border-default);
+  border-bottom: 0;
+}
+
+.u-toolbar--vertical .u-toolbar__content,
+.u-toolbar--vertical .u-toolbar__start,
+.u-toolbar--vertical .u-toolbar__end {
+  flex-direction: column;
+  align-items: stretch;
 }
 
 .u-toolbar__content {
