@@ -1,4 +1,5 @@
 <script lang="ts">
+import { useComponentProps } from '@uilo/kit-config';
 /** 工具栏属性。 */
 export interface Props {
   /** 可访问名称。 */
@@ -34,12 +35,13 @@ export interface Slots {
 </script>
 
 <script setup lang="ts">
-withDefaults(defineProps<Props>(), {
+const rawProps = withDefaults(defineProps<Props>(), {
   label: '',
   sticky: false,
   stickyOffset: 0,
   orientation: 'horizontal',
 });
+const props = useComponentProps('UToolbar', rawProps);
 defineSlots<Slots>();
 </script>
 
@@ -47,19 +49,22 @@ defineSlots<Slots>();
   <div
     class="u-toolbar"
     :class="{
-      'is-sticky': sticky,
-      'u-toolbar--vertical': orientation === 'vertical',
+      'is-sticky': props.sticky,
+      'u-toolbar--vertical': props.orientation === 'vertical',
     }"
     role="toolbar"
-    :aria-orientation="orientation"
+    :aria-orientation="props.orientation"
     :style="
-      sticky
+      props.sticky
         ? {
-            top: typeof stickyOffset === 'number' ? `${stickyOffset}px` : stickyOffset,
+            top:
+              typeof props.stickyOffset === 'number'
+                ? `${props.stickyOffset}px`
+                : props.stickyOffset,
           }
         : undefined
     "
-    v-bind="label ? { 'aria-label': label } : {}"
+    v-bind="props.label ? { 'aria-label': props.label } : {}"
   >
     <div v-if="$slots.start" class="u-toolbar__start"><slot name="start" /></div>
     <div class="u-toolbar__content"><slot /></div>

@@ -79,7 +79,7 @@ import { UToolbar } from '@uilo/kit-toolbar';
 
 | 属性            | 类型                         | 默认值         | 说明                                   |
 | --------------- | ---------------------------- | -------------- | -------------------------------------- |
-| `label?`        | `string`                     | `—`            | 可访问名称。                           |
+| `label?`        | `string`                     | `''`           | 可访问名称。                           |
 | `sticky?`       | `boolean`                    | `false`        | 是否吸顶。                             |
 | `stickyOffset?` | `number \| string`           | `0`            | 吸顶时距顶部的距离（数字按 px 处理）。 |
 | `orientation?`  | `'horizontal' \| 'vertical'` | `'horizontal'` | 排列方向。                             |

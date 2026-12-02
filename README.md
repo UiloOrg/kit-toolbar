@@ -79,7 +79,7 @@ import { UToolbar } from '@uilo/kit-toolbar';
 
 | Prop            | Type                         | Default        | Description                                       |
 | --------------- | ---------------------------- | -------------- | ------------------------------------------------- |
-| `label?`        | `string`                     | `—`            | Accessible name.                                  |
+| `label?`        | `string`                     | `''`           | Accessible name.                                  |
 | `sticky?`       | `boolean`                    | `false`        | Whether sticky.                                   |
 | `stickyOffset?` | `number \| string`           | `0`            | Offset from the top when sticky (numbers are px). |
 | `orientation?`  | `'horizontal' \| 'vertical'` | `'horizontal'` | Toolbar orientation.                              |
