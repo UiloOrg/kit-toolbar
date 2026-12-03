@@ -85,7 +85,7 @@ defineSlots<Slots>();
 .u-toolbar.is-sticky {
   position: sticky;
   top: 0;
-  z-index: 10;
+  z-index: var(--uilo-z-base);
 }
 
 .u-toolbar--vertical {
@@ -115,5 +115,15 @@ defineSlots<Slots>();
   display: flex;
   align-items: center;
   gap: var(--uilo-space-2);
+}
+
+/* 手机触屏：内容自动换行，避免横向溢出；桌面保持单行 */
+@media (pointer: coarse) and (width < 640px) {
+  .u-toolbar,
+  .u-toolbar__content,
+  .u-toolbar__start,
+  .u-toolbar__end {
+    flex-wrap: wrap;
+  }
 }
 </style>
