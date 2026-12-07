@@ -28,7 +28,7 @@ import { UToolbar } from '@uilo/kit-toolbar';
 .example-stack {
   display: grid;
   gap: var(--uilo-space-4);
-  max-width: 520px;
+  max-width: calc(520 * var(--uilo-unit));
 }
 
 .demo-item {

@@ -78,7 +78,7 @@ defineSlots<Slots>();
   align-items: center;
   gap: var(--uilo-space-3);
   padding: var(--uilo-space-2) var(--uilo-space-3);
-  border-bottom: 1px solid var(--uilo-color-border-default);
+  border-bottom: var(--uilo-border-width-hairline) solid var(--uilo-color-border-default);
   background: var(--uilo-color-bg-surface);
 }
 
@@ -92,7 +92,7 @@ defineSlots<Slots>();
   flex-direction: column;
   align-items: stretch;
   width: fit-content;
-  border-right: 1px solid var(--uilo-color-border-default);
+  border-right: var(--uilo-border-width-hairline) solid var(--uilo-color-border-default);
   border-bottom: 0;
 }
 
