@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
+    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+  </picture>
+</p>
+
 # UToolbar Toolbar
 
 English | [简体中文](https://github.com/UiloOrg/kit-toolbar/blob/main/README.zh-CN.md)
@@ -56,7 +63,7 @@ import { UToolbar } from '@uilo/kit-toolbar';
 .example-stack {
   display: grid;
   gap: var(--uilo-space-4);
-  max-width: 520px;
+  max-width: calc(520 * var(--uilo-unit));
 }
 
 .demo-item {

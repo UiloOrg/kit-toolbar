@@ -1,5 +1,6 @@
 <script lang="ts">
 import { useComponentProps } from '@uilo/kit-config';
+import { px } from '@uilo/kit-unit';
 /** 工具栏属性。 */
 export interface Props {
   /** 可访问名称。 */
@@ -58,9 +59,7 @@ defineSlots<Slots>();
       props.sticky
         ? {
             top:
-              typeof props.stickyOffset === 'number'
-                ? `${props.stickyOffset}px`
-                : props.stickyOffset,
+              typeof props.stickyOffset === 'number' ? px(props.stickyOffset) : props.stickyOffset,
           }
         : undefined
     "

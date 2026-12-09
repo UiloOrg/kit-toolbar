@@ -25,6 +25,6 @@ describe('UToolbar', () => {
     });
     expect(wrapper.classes()).toContain('u-toolbar--vertical');
     expect(wrapper.attributes('aria-orientation')).toBe('vertical');
-    expect(wrapper.attributes('style')).toContain('top: 42px');
+    expect(wrapper.attributes('style')).toContain('top: calc(42 * var(--uilo-unit))');
   });
 });
