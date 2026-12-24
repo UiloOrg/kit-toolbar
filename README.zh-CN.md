@@ -12,7 +12,6 @@
 承载操作按钮的横向或纵向工具条。
 
 - 分类：布局
-- 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-toolbar](https://github.com/UiloOrg/kit-toolbar)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/toolbar](https://uiloorg.github.io/kit/zh-CN/components/toolbar)
 

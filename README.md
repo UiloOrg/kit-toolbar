@@ -12,7 +12,6 @@ English | [简体中文](https://github.com/UiloOrg/kit-toolbar/blob/main/README
 Horizontal or vertical bar that holds actions.
 
 - Category: Layout
-- Since: 0.1.0
 - Repository: [UiloOrg/kit-toolbar](https://github.com/UiloOrg/kit-toolbar)
 - Documentation: [uiloorg.github.io/kit/components/toolbar](https://uiloorg.github.io/kit/components/toolbar)
 
