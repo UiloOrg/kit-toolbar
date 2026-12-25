@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-toolbar",
   "version": "1.0.0",
-  "description": "Uilo base-vue 工具栏组件",
+  "description": "Toolbar component for Uilo base-vue",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
